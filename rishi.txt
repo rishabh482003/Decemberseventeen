@@ -1,0 +1,35 @@
+Media tags
+
+1) Video Tag    =   <video src=""> </video>
+Normal Way = <video src="./WAVY_hd.mp4" controls height="400px" width="700px">   </video>
+Formal way =     <video controls height="300px" width="500px">
+                    <source src="./WAVY_hd.mp4">
+                 </video>
+
+
+2) Audio Tag    =  <audio src=""> </audio>
+
+Normal Way <audio src="Yaha source code dalega audio ka" controls >  </audio>
+Formal way =    <audio controls>
+                    <source src="./WAVY_hd.mp4">
+                </audio>
+
+
+3) Youtube Video Tag =  <iframe src=""> </iframe>
+
+ <iframe src=" Yaha youtube share ke option se copy karke lagana or yout.be sahi se likhna 
+                        or /embed/ bhi likhna or allowfullscreen bhi likhna/ niche example hai"></iframe>
+    <iframe src="https://youtube.com/embed/WzvMdAEzAAk?si=5KvZ62HY742Ah0iC" allowfullscreen></iframe>
+
+------------------------------------------------------------------------------------------------------------------
+
+Multi page Website
+
+First of all we make three sections = <head> </head>   <Main> </main>  <footer> </footer>
+
+copyright ka symbol banane ke liye footer section me ye likho
+ <footer> 
+   <p>Copyright &copy; Made with LOVE </p>
+ </footer>
+ 
+ 
