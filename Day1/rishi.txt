@@ -1,0 +1,64 @@
+Lecture 1 /  CoderArmy /  17/12/25
+
+CSS :- Cascading Style Sheet
+
+How to write CSS ? SEE index.html
+
+There are three ways to write CSS
+
+1) Inline -  Which was write in line 
+ <h1 style="background-color: bisque;">  Gym Website  </h1>
+ Bas kisi bhi tag ke andar style tag ka use karo style = " "
+
+2) Internal - Which was write under head tag 
+<style> 
+h1{
+    background colour : blue
+}
+</style>
+
+3) External - We make another file name - style.css and link them into html file under
+head tag using link tag / <link rel="stylesheet" href="./style.css">
+and write css under style.css , crystal clear concept
+
+Best way to write CSS is External file css / Make file style.css link in html and write css
+
+--------------------------------------------------------------------------------------------
+
+What is CSS Selector ? Index2.html
+In which we can select and write css
+
+1) Tag ya Element ke basis pr like - 
+h1{
+    background color: Blue
+}
+ 
+2) Id basis - give unique id every time and call it by "#"
+#hello{
+    background color : Red
+} 
+
+3) Class basis - give unique name as well and call it by "."
+.first{
+    background color: Red
+}
+
+4) Group Basis - To write in group 
+h1 , #hello {
+    background color : red
+}
+
+----------------------------------------------------------------------------------------------
+
+CSS Colors
+In Css there are three colors R G B - with combination of them we can make any color in it
+in each color we have value from (0-255) like (177,555,787)
+
+CSS Fonts
+It was calculated in pixel 
+pixel = picture element
+pixel is smallest unit of the picture.
+
+em rem vh vw 
+font weight , google fonts , font style 
+
